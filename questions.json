@@ -1,0 +1,112 @@
+[
+  {
+    "questionNo": 1,
+    "question": "What is the correct order of a formal letter’s format?",
+    "options": [
+      "Date → Sender’s Address → Receiver’s Address → Subject → Salutation → Body → Closing",
+      "Sender’s Address → Date → Receiver’s Address → Subject → Salutation → Body → Closing",
+      "Subject → Sender’s Address → Date → Receiver’s Address → Body → Salutation → Closing",
+      "Salutation → Body → Closing → Subject → Date → Sender’s Address "
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 2,
+    "question": "Where should the sender’s address be placed?",
+    "options": [
+      "Bottom of the letter",
+      "Top-left corner",
+      "After the salutation",
+      "On the envelope only"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 3,
+    "question": "How should the date be written in a formal letter?",
+    "options": [
+      "06/30/2024",
+      "2024-06-30",
+      "June 30",
+      "30th June 2024"
+    ],
+    "correct": 3
+  },
+  {
+    "questionNo": 4,
+    "question": "What is the correct salutation for a formal letter when you know the recipient’s name?",
+    "options": [
+      "Dear Mr. Sharma,",
+      "Hello Mr. Sharma!",
+      "Hey Sir,",
+      "Hi there,"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": 5,
+    "question": "Which subject line is correctly formatted?",
+    "options": [
+      "Subject: Request for Library Membership Renewal",
+      "Subject: request for library membership renewal",
+      "SUBJECT: REQUEST FOR LIBRARY MEMBERSHIP RENEWAL",
+      "Subject: Request For Library Membership Renewal"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": 6,
+    "question": "What should the body of a formal letter include?",
+    "options": [
+      "Only the sender’s demands",
+      "Introduction, main content, and conclusion",
+      "A long personal story",
+      "Slang and abbreviations"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 7,
+    "question": "How should you end a formal letter?",
+    "options": [
+      "Bye!",
+      "With love,",
+      "Yours sincerely,",
+      "See you soon,"
+    ],
+    "correct": 2
+  },
+  {
+    "questionNo": 8,
+    "question": "Which of these is a formal letter’s purpose?",
+    "options": [
+      "Inviting a friend to a party",
+      "Applying for a job",
+      "Chatting with a cousin",
+      "Posting on social media"
+    ],
+    "correct": 1
+  },
+  {
+    "questionNo": 9,
+    "question": "What should you avoid in a formal letter?",
+    "options": [
+      "Emojis and slang",
+      "Clear subject lines",
+      "Proper punctuation",
+      "Polite tone"
+    ],
+    "correct": 0
+  },
+  {
+    "questionNo": 10,
+    "question": "Which part of the letter states the purpose clearly?",
+    "options": [
+      "Salutation",
+      "Subject line",
+      "Sender’s address",
+      "Date"
+    ],
+    "correct": 1
+  }
+]
